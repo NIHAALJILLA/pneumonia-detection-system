@@ -117,7 +117,7 @@ python -m pip install -r requirements.txt
 
 ## Required model and dataset files
 
-The source code and result images are in this repository, but the uploaded files did **not** include the trained `.keras` model or the chest X-ray dataset.
+The two trained Keras models have been supplied for this project, but they are not yet committed to this repository. They need Git LFS because the improved model is larger than GitHub's regular 100 MB file limit. The chest X-ray dataset is still a separate prerequisite for training and full evaluation.
 
 ### Model file
 
@@ -135,7 +135,18 @@ pneumonia_detection_best.keras
 
 Upload the improved model file to the project root (or change `MODEL_PATH` accordingly) to run predictions. `run_demo.py` expects `pneumonia_best_improved.keras`; `evaluate_model.py` currently expects `pneumonia_detection_best.keras`.
 
-Keras model files can be large. GitHub blocks individual files larger than 100 MB; for larger model files, use Git LFS or an external model-artifact host and document the download step. Do not commit a model until its size and redistribution rights are checked.
+The supplied model files are approximately 95.0 MB (`pneumonia_detection_best.keras`) and 239.3 MB (`pneumonia_best_improved.keras`). GitHub's regular Git file upload limit is 100 MB, so use Git LFS for both model files. Once the files are placed in the repository root, run:
+
+```bash
+git lfs install
+git lfs track "*.keras"
+git add .gitattributes
+git add pneumonia_detection_best.keras pneumonia_best_improved.keras
+git commit -m "Add trained Keras models via Git LFS"
+git push origin main
+```
+
+Git LFS stores the model binaries separately from normal Git objects. Check your GitHub LFS storage and bandwidth allowance before pushing. The files are not uploaded yet; the commands above complete that upload from your computer.
 
 ### Dataset directory layout
 
