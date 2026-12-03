@@ -10,7 +10,6 @@ env/
 # Training artifacts
 *.log
 *.h5
-*.keras
 *.ckpt
 checkpoint/
 
