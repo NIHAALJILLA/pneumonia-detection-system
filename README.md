@@ -29,16 +29,15 @@ The reported confusion matrix is:
 
 These values correspond to 624 test images in the supplied report. They are reproduced here as reported project results, not as an independently rerun evaluation in this repository session.
 
-## Visual results
+## Generated visualizations
 
-### Evaluation dashboard
-![Pneumonia evaluation dashboard](assets/evaluation_dashboard.webp)
+The supplied demo/evaluation scripts generate these files after running with the required trained model and chest X-ray test dataset:
 
-### Training and fine-tuning curves
-![Improved model training curves](assets/improved_results.webp)
+- `sample_predictions.png` — grid of sample X-rays with true and predicted labels.
+- `evaluation_dashboard.png` — confusion matrix, ROC curve, and model metric chart.
+- `improved_results.png` — training/validation accuracy and loss curves, confusion matrix, and ROC curve.
 
-### Example X-ray predictions
-![Sample chest X-ray predictions](assets/sample_predictions.webp)
+The three WebP preview images supplied in the chat are not committed in this repository yet; GitHub's connected file-writing route used here accepts text files only. The scripts can regenerate the corresponding PNG plots when the model and dataset are available.
 
 ## Project structure
 
