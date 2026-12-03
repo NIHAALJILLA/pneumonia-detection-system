@@ -1,0 +1,32 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Training artifacts
+*.log
+*.h5
+*.keras
+*.ckpt
+checkpoint/
+
+# Dataset (download separately; respect its terms)
+chest_xray/
+archive.zip
+dataset/
+
+# Generated plots (committed reference WebP images live in assets/)
+evaluation_results.png
+evaluation_dashboard.png
+improved_results.png
+sample_predictions.png
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
